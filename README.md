@@ -29,4 +29,4 @@
 
 ---
 
-🔗 **웹사이트** · https://dokikku.com
+🔗 **웹사이트** · https://www.dokikku.com
