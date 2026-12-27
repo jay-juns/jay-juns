@@ -1,16 +1,32 @@
-## Hi there 👋
+# ⚡ jay-juns
 
-<!--
-**jay-juns/jay-juns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 아이디어를 구현하고, 경험을 완성합니다.
 
-Here are some ideas to get you started:
+**🛠️ 구현 → 🔍 검증 → ✨ 개선**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👋 소개
+
+안녕하세요, **jay-juns**입니다.
+
+아이디어를 실제 서비스와 인터랙션으로 구현하고, 의도한 경험에 가까워질 때까지 확인하고 개선합니다.
+큰 흐름을 놓치지 않으면서 화면과 동작의 작은 차이까지 살펴봅니다.
+
+## 🧭 개발 방향
+
+🛠️ **구현** — 기획한 기능과 경험을 작동하는 결과물로 만듭니다.
+
+🔍 **검증** — 화면과 동작을 직접 확인하고 문제를 찾아냅니다.
+
+✨ **개선** — 어색한 부분을 반복해서 다듬어 완성도를 높입니다.
+
+🧩 **관리** — 소스와 변경 이력을 기준으로 작업 흐름을 이어갑니다.
+
+## 🚀 관심 영역
+
+🌐 웹 서비스 · 🎮 사용자 인터랙션 · 💡 사용자 경험 · 🔄 반복 개선
+
+---
+
+🔗 **웹사이트** · https://dokikku.com
