@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="278" viewBox="0 0 630 278" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">GitHub 저장소별 주 사용 언어</title>
+  <desc id="chart-desc">총 40개 저장소. TypeScript 15개 (37.5%), JavaScript 11개 (27.5%), Swift 6개 (15%), Vue 3개 (7.5%), HTML 2개 (5%), CSS 1개 (2.5%), 미분류 2개 (5%). 저장소별 대표 언어 기준이며 코드 바이트 기준은 아닙니다.</desc>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:13px;fill:#24292f}
+    .heading{font-size:15px;font-weight:650}.muted,.percent{fill:#57606a}.label,.metric{font-weight:600}.track{fill:#eaeef2}
+    @media(prefers-color-scheme:dark){text{fill:#e6edf3}.muted,.percent{fill:#8b949e}.track{fill:#30363d}}
+  </style>
+  <text x="12" y="19" class="heading">총 40개 저장소</text>
+  <text x="606" y="19" text-anchor="end" class="muted">38개 언어 분류 · 2개 미분류</text>
+  <text x="133" y="34" class="muted" font-size="10">0%</text>
+  <text x="493" y="34" text-anchor="end" class="muted" font-size="10">40%</text>
+  <g><circle cx="16" cy="53" r="4.5" fill="#3178c6"/><text x="28" y="57" class="label">TypeScript</text><rect x="133" y="46" width="360" height="14" rx="7" class="track"/><rect x="133" y="46" width="337.5" height="14" rx="7" fill="#3178c6"/><text x="509" y="57" class="metric">15개</text><text x="606" y="57" class="percent" text-anchor="end">37.5%</text></g>
+  <g><circle cx="16" cy="83" r="4.5" fill="#dcb72d"/><text x="28" y="87" class="label">JavaScript</text><rect x="133" y="76" width="360" height="14" rx="7" class="track"/><rect x="133" y="76" width="247.5" height="14" rx="7" fill="#dcb72d"/><text x="509" y="87" class="metric">11개</text><text x="606" y="87" class="percent" text-anchor="end">27.5%</text></g>
+  <g><circle cx="16" cy="113" r="4.5" fill="#f05138"/><text x="28" y="117" class="label">Swift</text><rect x="133" y="106" width="360" height="14" rx="7" class="track"/><rect x="133" y="106" width="135" height="14" rx="7" fill="#f05138"/><text x="509" y="117" class="metric">6개</text><text x="606" y="117" class="percent" text-anchor="end">15.0%</text></g>
+  <g><circle cx="16" cy="143" r="4.5" fill="#42b883"/><text x="28" y="147" class="label">Vue</text><rect x="133" y="136" width="360" height="14" rx="7" class="track"/><rect x="133" y="136" width="67.5" height="14" rx="7" fill="#42b883"/><text x="509" y="147" class="metric">3개</text><text x="606" y="147" class="percent" text-anchor="end">7.5%</text></g>
+  <g><circle cx="16" cy="173" r="4.5" fill="#e34c26"/><text x="28" y="177" class="label">HTML</text><rect x="133" y="166" width="360" height="14" rx="7" class="track"/><rect x="133" y="166" width="45" height="14" rx="7" fill="#e34c26"/><text x="509" y="177" class="metric">2개</text><text x="606" y="177" class="percent" text-anchor="end">5.0%</text></g>
+  <g><circle cx="16" cy="203" r="4.5" fill="#663399"/><text x="28" y="207" class="label">CSS</text><rect x="133" y="196" width="360" height="14" rx="7" class="track"/><rect x="133" y="196" width="22.5" height="14" rx="7" fill="#663399"/><text x="509" y="207" class="metric">1개</text><text x="606" y="207" class="percent" text-anchor="end">2.5%</text></g>
+  <g><circle cx="16" cy="233" r="4.5" fill="#8b949e"/><text x="28" y="237" class="label">미분류</text><rect x="133" y="226" width="360" height="14" rx="7" class="track"/><rect x="133" y="226" width="45" height="14" rx="7" fill="#8b949e"/><text x="509" y="237" class="metric">2개</text><text x="606" y="237" class="percent" text-anchor="end">5.0%</text></g>
+  <text x="12" y="272" class="muted" font-size="11">GitHub 대표 언어 기준 · 2027.01.01</text>
+</svg>
